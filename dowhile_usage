@@ -1,0 +1,16 @@
+//get a input for a variable and the input should be greater than 10. if the input is not greater than 10. ask the user to renter the input until he gets right
+
+import java.util.*;
+class dowhileusage
+{
+    public static void main(String[]args)
+    {
+        int num;
+        do
+        {
+            System.out.print("enter num greater than 10:");
+            Scanner obj=new Scanner(System.in);
+             num=obj.nextInt();
+        }while(num<=10);
+    }
+}
