@@ -1,0 +1,62 @@
+import java.util.*;
+class animals{
+    String names;
+    int age;
+    void makesound() {
+        System.out.println("animal can make sounds");  }}
+class dog extends animals{
+  String breed;
+  void makesound()  {
+      System.out.println("dog barks"); }
+  void fetch(){
+      System.out.println("dog fetching");}
+}
+class cat extends animals
+{
+    String colour;
+    void makesound()
+    {
+        System.out.println("cat meos");
+    }
+    void climb()
+    {
+        System.out.println("cat climbs");
+    }
+}
+class codindchallenges
+{
+    public static void main(String[]args)
+    {
+            animals a1=new animals();
+            a1.names= "rhino";
+            a1.age= 20;
+            System.out.println(a1.names);
+        System.out.println(a1.age);
+        a1.makesound();
+        System.out.println("-----------------------------------------------------");
+            dog d1=new dog();
+            d1.names="dog";
+            d1.age=3;
+            d1.breed="GERMAN SHEPARD";
+            System.out.println(d1.names);
+            System.out.println(d1.age);
+            System.out.println(d1.breed);
+            d1.fetch();
+            d1.makesound();
+        System.out.println("-----------------------------------------------------");
+        cat c1=new cat();
+            c1.names="snowbell";
+            c1.age=2;
+            c1.colour="pure white";
+            System.out.println(c1.names);
+            System.out.println(c1.age);
+            System.out.println(c1.colour);
+            c1.makesound();
+            c1.climb();
+        System.out.println("-----------------------------------------------------");
+
+    }
+}
+
+
+
